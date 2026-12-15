@@ -15,7 +15,7 @@ At their core, LLMs **predict** rather than **search**.
 
 Suppose you search Google for "Ekam's moon landing experience". Google checks its index, finds no page about any such trip, and returns little or nothing relevant.
 
-Now ask an LLM, "What was Ekam's moon landing experience like?" By default it does not check whether the trip ever happened. Its job is to produce plausible text, so it may happily describe the liftoff, the first step onto the lunar dust, and the breathtaking view of Earth.
+Now ask an LLM (base model), "What was Ekam's moon landing experience like?" By default it does not check whether the trip ever happened. Its job is to produce plausible text, so it may happily describe the liftoff, the first step onto the lunar dust, and the breathtaking view of Earth.
 
 A response like that would send me *over the moon*. In reality, I'm not an astronaut. The closest I've been to the moon is looking at it.
 
