@@ -11,11 +11,13 @@ At their core, LLMs **predict** rather than **search**.
 - A **search engine** looks through an index of existing web pages and retrieves matching sources.
 - An **LLM** predicts the most likely next token, based on patterns it learned during training.
 
-### Example: The "Ekam Bakery" Test
+### Example: Ekam's Moon Landing
 
-Suppose you search for "Ekam Bakery" on Google, and no such bakery exists. Google checks its index, finds nothing that matches well, and returns little or nothing relevant.
+Suppose you search Google for "Ekam's moon landing experience". Google checks its index, finds no page about any such trip, and returns little or nothing relevant.
 
-Now ask an LLM about Ekam Bakery. By default it does not look up a live database of businesses. Its job is to produce plausible text, so it may give you a smooth, confident description of the bakery and why it is great.
+Now ask an LLM, "What was Ekam's moon landing experience like?" By default it does not check whether the trip ever happened. Its job is to produce plausible text, so it may happily describe the liftoff, the first step onto the lunar dust, and the breathtaking view of Earth.
+
+A response like that would send me *over the moon*. In reality, I'm not an astronaut. The closest I've been to the moon is looking at it.
 
 > When a model generates plausible-sounding information that is not grounded in facts, that is called a **hallucination**.
 
