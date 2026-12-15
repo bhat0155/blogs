@@ -1,4 +1,15 @@
 [
+   {
+      "id": "AI under the hood",
+      "slug": "ai-under-the-hood",
+      "title": "Why AI Acts Like That: Tokens, Context Windows, and Hallucinations Explained",
+      "category": "AI Development",
+      "tags": ["AI", "ChatGPT", "Claude"],
+      "date": "2026-12-14",
+      "excerpt": "Why LLMs guess instead of search, how tokens affect cost, why context windows overflow, and how tools, RAG, and agents turn a raw model into a useful assistant.",
+      "image": "/images/AI-tokens.jpg",
+      "mdPath": "/posts/basics-of-AI.md"
+    },
   {
       "id": "Azure Network Watcher: What It Is, Why It Matters, and How I Used It to Diagnose a Broken NSG Rule",
       "slug": "azure-network-watcher-nsg-diagnostics",
