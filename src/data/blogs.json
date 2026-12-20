@@ -1,4 +1,14 @@
-[
+[ {
+  "id": "llm-behaviour-and-response-generation",
+  "slug": "understanding-llm-behaviour",
+  "title": "Understanding LLM Behaviour: How AI Interprets Prompts, Uses Context, and Generates Responses",
+  "category": "AI Development",
+  "tags": ["AI", "LLM", "ChatGPT", "Claude", "Prompt Engineering", "AI Agents"],
+  "date": "2026-12-20",
+  "excerpt": "How neural networks learn patterns, how Transformer architecture uses attention and QKV, what happens inside a Transformer, and how LLMs learn through training and generate responses through inference and next-token prediction.",
+  "image": "/images/transformer.jpg",
+  "mdPath": "/posts/inside-ai.md"
+},
    {
       "id": "AI under the hood",
       "slug": "ai-under-the-hood",
